@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Branding - Dafa Rizqi Arkananta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">Dafa Rizqi Arkananta</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#cv">Curriculum Vitae</a></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <div class="hero-inner">
+
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img id="hero-photo" src="assets/homepage.jpg" alt="Foto profil"/>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <span class="hero-tag">✦ Personal Branding</span>
+        <h1>Hai, Saya <em>Dafa</em> —<br>Tertarik pada Jaringan & Cybersecurity</h1>
+        <p>Saya siswa SIJA yang penasaran banget sama dunia jaringan dan cybersecurity. Suka ngulik gimana sistem bekerja, gimana jaringan dibangun, dan gimana cara ngejaganya biar tetap aman. Sekarang lagi fokus ngembangin skill lewat praktik langsung dan belajar hal-hal baru di dunia IT.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-text reveal">
+        <p class="section-label">Kenalan Yuk</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-accordion" data-active="riwayat">
+          <div class="about-tabs" role="tablist" aria-label="About Me">
+            <button class="about-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="about-panel-riwayat" data-key="riwayat">Riwayat Keluarga</button>
+            <button class="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel-pendidikan" data-key="pendidikan">Pendidikan dan Hobi</button>
+            <button class="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel-minat" data-key="minat">Minat dan Cita-Cita</button>
+            <button class="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel-kelebihan" data-key="kelebihan">Kelebihan Diri</button>
+          </div>
+
+          <div class="about-panel">
+            <div id="about-panel-riwayat" class="about-panel-card is-active" role="tabpanel" data-key="riwayat">
+              <h3>Riwayat Keluarga</h3>
+              <p>Saya berasal dari keluarga yang selalu mendukung pendidikan dan pengembangan diri saya. Saya merupakan anak tunggal di keluarga, sehingga saya terbiasa menjadi pribadi yang mandiri dan bertanggung jawab. Lingkungan keluarga menjadi salah satu motivasi saya untuk terus belajar, berkembang, dan mengejar cita-cita di bidang teknologi informasi.</p>
+            </div>
+
+            <div id="about-panel-pendidikan" class="about-panel-card" role="tabpanel" data-key="pendidikan" aria-hidden="true">
+              <h3>Pendidikan dan Hobi</h3>
+              <p>Saya memulai pendidikan dari TK Pratama Wijaya, kemudian melanjutkan ke SD Negeri Candi 1 Semarang, SMP Negeri 9 Semarang, dan saat ini saya bersekolah di SMK Negeri 7 Semarang jurusan Sistem Informasi Jaringan dan Aplikasi (SIJA). Di waktu luang, saya memiliki hobi menonton film.</p>
+            </div>
+
+            <div id="about-panel-minat" class="about-panel-card" role="tabpanel" data-key="minat" aria-hidden="true">
+              <h3>Minat dan Cita-Cita</h3>
+              <p>Saya memiliki minat besar di bidang jaringan komputer dan cybersecurity. Saya tertarik mempelajari bagaimana sistem bekerja, mengelola keamanan jaringan, dan memahami ancaman digital di dunia teknologi. Saya bercita-cita menjadi seorang profesional di bidang cybersecurity yang mampu menjaga sistem jaringan yang aman dan efisien.</p>
+            </div>
+
+            <div id="about-panel-kelebihan" class="about-panel-card" role="tabpanel" data-key="kelebihan" aria-hidden="true">
+              <h3>Kelebihan Diri</h3>
+              <p>Saya memiliki beberapa kelebihan diri, seperti kemampuan beradaptasi yang baik, komunikasi yang efektif, dan kemampuan untuk bekerja sama dalam tim. Saya juga termasuk orang yang selalu ingin meningkatkan diri dengan cara mencoba berbagai hal baru.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="skills-inner">
+      <p class="section-label">Kemampuan Saya</p>
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skills-bars">
+          <div class="skill-item reveal">
+            <div class="skill-header">
+              <span class="skill-name">HTML & CSS</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="bar-bg"><div class="bar-fill" data-pct="65"></div></div>
+          </div>
+
+          <div class="skill-item reveal">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">40%</span>
+            </div>
+            <div class="bar-bg"><div class="bar-fill" data-pct="40"></div></div>
+          </div>
+
+          <div class="skill-item reveal">
+            <div class="skill-header">
+              <span class="skill-name">UI/UX Design</span>
+              <span class="skill-pct">50%</span>
+            </div>
+            <div class="bar-bg"><div class="bar-fill" data-pct="50"></div></div>
+          </div>
+
+          <div class="skill-item reveal">
+            <div class="skill-header">
+              <span class="skill-name">Networking</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="bar-bg"><div class="bar-fill" data-pct="85"></div></div>
+          </div>
+
+          <div class="skill-item reveal">
+            <div class="skill-header">
+              <span class="skill-name">Cybersecurity</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="bar-bg"><div class="bar-fill" data-pct="75"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-focus">
+          <div class="focus-card reveal">
+            <p class="focus-label">Fokus Utama</p>
+            <h3>Networking</h3>
+            <p>Saya memiliki ketertarikan besar pada dunia jaringan komputer, mulai dari konfigurasi dasar, manajemen perangkat, hingga troubleshooting koneksi. Saya senang mempelajari bagaimana sebuah jaringan dapat bekerja secara stabil, aman, dan efisien dalam mendukung kebutuhan teknologi modern.</p>
+          </div>
+
+          <div class="focus-card reveal">
+            <p class="focus-label">Fokus Utama</p>
+            <h3>Cybersecurity</h3>
+            <p>Saya juga fokus mempelajari hal-hal terkait cybersecurity untuk memahami cara melindungi sistem dan jaringan dari ancaman digital. Bagi saya, keamanan merupakan bagian penting dalam dunia IT karena menjaga data dan sistem tetap aman adalah tanggung jawab utama di era digital saat ini.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  
+
+  <section id="portfolio">
+    <div class="portfolio-inner">
+      <p class="section-label">Karya / Proyek</p>
+      <h2 class="section-title">Portfolio</h2>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb">
+            <img class="portfolio-thumb-img" src="assets/websitesiswa.png" alt="Preview Website Absensi Siswa" loading="lazy" />
+          </div>
+
+          <div class="portfolio-head">
+            <h3 class="portfolio-title">Website Absensi Siswa</h3>
+            <button class="portfolio-toggle" type="button" aria-expanded="false" aria-controls="portfolio-body-1">Expand</button>
+          </div>
+
+          <div class="portfolio-body" id="portfolio-body-1">
+            <ul class="portfolio-list">
+              <li>Sebuah website dinamis yang digunakan siswa untuk melakukan absensi.</li>
+              <li><a class="portfolio-link" href="https://web-siswa-ten.vercel.app/" target="_blank" rel="noopener noreferrer">https://web-siswa-ten.vercel.app/</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb">
+            <img class="portfolio-thumb-img" src="assets/websiteadmin.png" alt="Preview Website Monitoring Absensi untuk Admin" loading="lazy" />
+          </div>
+
+          <div class="portfolio-head">
+            <h3 class="portfolio-title">Website Monitoring Absensi untuk Admin</h3>
+            <button class="portfolio-toggle" type="button" aria-expanded="false" aria-controls="portfolio-body-2">Expand</button>
+          </div>
+
+          <div class="portfolio-body" id="portfolio-body-2">
+            <ul class="portfolio-list">
+              <li>Sebuah website dinamis yang digunakan admin untuk memonitor kegiatan absensi siswa di website sebelumnya.</li>
+              <li><a class="portfolio-link" href="https://web-admin-gilt.vercel.app/" target="_blank" rel="noopener noreferrer">https://web-admin-gilt.vercel.app/</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb">
+            <img class="portfolio-thumb-img" src="assets/websiteroblox.png" alt="Preview Website Roblox World" loading="lazy" />
+          </div>
+
+          <div class="portfolio-head">
+            <h3 class="portfolio-title">Website Roblox World</h3>
+            <button class="portfolio-toggle" type="button" aria-expanded="false" aria-controls="portfolio-body-3">Expand</button>
+          </div>
+
+          <div class="portfolio-body" id="portfolio-body-3">
+            <ul class="portfolio-list">
+              <li>Sebuah website statis yang menampilkan berbagai game populer di roblox serta komunitasnya.</li>
+              <li><a class="portfolio-link" href="https://robloxworld.infinityfree.me/" target="_blank" rel="noopener noreferrer">https://robloxworld.infinityfree.me/</a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv">
+    <div class="cv-inner">
+      <p class="section-label">Dokumen Saya</p>
+      <h2 class="section-title">Curriculum Vitae</h2>
+
+      <button class="cv-toggle" type="button" aria-expanded="false" aria-controls="cv-panel">Open CV</button>
+
+      <div class="cv-panel" id="cv-panel" aria-hidden="true">
+        <div class="cv-preview" aria-label="Preview CV">
+          <embed class="cv-embed" src="assets/CURRICULUM%20VITAE%20FIX%20.pdf" type="application/pdf" />
+        </div>
+        <a class="cv-download" href="assets/CURRICULUM%20VITAE%20FIX%20.pdf" download>Download</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Dafa Rizqi Arkananta</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/inttegr?igsh=Y3cxbWJmMHgwbTNj" target="_blank" rel="noopener noreferrer" title="Instagram">IG</a>
+      <a href="https://www.linkedin.com/in/dafa-arkananta-05b3a1392" target="_blank" rel="noopener noreferrer" title="LinkedIn">in</a>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver(entries => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          entry.target.style.transitionDelay = (i % 4) * 0.1 + 's';
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => io.observe(el));
+
+    // Skill bar animation
+    const bars = document.querySelectorAll('.bar-fill');
+    const barObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const pct = entry.target.dataset.pct;
+          entry.target.style.width = pct + '%';
+          barObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    bars.forEach(bar => barObserver.observe(bar));
+
+    // About accordion interaction
+    const aboutAccordion = document.querySelector('.about-accordion');
+    if (aboutAccordion) {
+      const tabs = Array.from(aboutAccordion.querySelectorAll('.about-tab'));
+      const panels = Array.from(aboutAccordion.querySelectorAll('.about-panel-card'));
+
+      const setAboutActive = (key) => {
+        aboutAccordion.dataset.active = key;
+
+        tabs.forEach(tab => {
+          const isActive = tab.dataset.key === key;
+          tab.classList.toggle('is-active', isActive);
+          tab.setAttribute('aria-selected', String(isActive));
+        });
+
+        panels.forEach(panel => {
+          const isActive = panel.dataset.key === key;
+          panel.classList.toggle('is-active', isActive);
+          panel.setAttribute('aria-hidden', String(!isActive));
+        });
+      };
+
+      aboutAccordion.addEventListener('click', (e) => {
+        const tab = e.target.closest('.about-tab');
+        if (!tab) return;
+        const key = tab.dataset.key;
+        if (!key) return;
+        setAboutActive(key);
+      });
+
+      // Ensure initial state is consistent
+      setAboutActive(aboutAccordion.dataset.active || 'riwayat');
+    }
+
+    // Portfolio expand/collapse
+    const portfolioToggles = document.querySelectorAll('.portfolio-toggle');
+    portfolioToggles.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.portfolio-card');
+        if (!card) return;
+        const bodyId = btn.getAttribute('aria-controls');
+        const body = bodyId ? document.getElementById(bodyId) : null;
+        if (!body) return;
+
+        const isOpen = card.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+        btn.textContent = isOpen ? 'Close' : 'Expand';
+        body.classList.toggle('is-open', isOpen);
+      });
+    });
+
+    // CV open/close
+    const cvToggle = document.querySelector('.cv-toggle');
+    const cvPanel = document.querySelector('.cv-panel');
+    if (cvToggle && cvPanel) {
+      cvToggle.addEventListener('click', () => {
+        const isOpen = cvPanel.classList.toggle('is-open');
+        cvToggle.setAttribute('aria-expanded', String(isOpen));
+        cvPanel.setAttribute('aria-hidden', String(!isOpen));
+        cvToggle.textContent = isOpen ? 'Close CV' : 'Open CV';
+      });
+    }
+  </script>
+
+</body>
+</html>
